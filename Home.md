@@ -36,7 +36,7 @@ Replace the shown MAC addresses with the MAC address of the raspberry pi that wi
 ```
 python3 listen.py
 ```
-
+then
 ```
 python3 send.py
 ```
